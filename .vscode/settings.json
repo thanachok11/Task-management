@@ -1,0 +1,14 @@
+{
+  "css.lint.unknownAtRules": "ignore",
+  "cSpell.ignoreRegExpList": [
+    "[\\u0E00-\\u0E7F]+"
+  ],
+  "cSpell.words": [
+    "Csvg",
+    "Crect",
+    "Notifs",
+    "nums",
+    "Prefs",
+    "protasker"
+  ]
+}
